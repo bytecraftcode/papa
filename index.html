@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Papa Perfecta: Más que un Alimento</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f5f5dc; /* Color beige */
+        }
+        .hero-section {
+            background-image: url('https://placehold.co/1200x600/b38867/ffffff?text=La+Papa+Perfecta');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .overlay {
+            background-color: rgba(0, 0, 0, 0.4);
+        }
+        /* Animación del botón */
+        .btn-animate:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        .btn-animate {
+            transition: all 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Sección de Héroe con imagen de fondo -->
+    <header class="hero-section h-screen flex items-center justify-center text-white text-center">
+        <div class="overlay absolute inset-0"></div>
+        <div class="container mx-auto px-4 relative z-10">
+            <h1 class="text-5xl md:text-7xl font-bold mb-4">La Papa Perfecta</h1>
+            <p class="text-xl md:text-2xl mb-8 font-light">
+                Descubre el humilde tesoro de la tierra, un alimento básico que nutre al mundo.
+            </p>
+            <a href="#about" class="bg-white text-yellow-700 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-yellow-100 btn-animate">
+                Explorar Más
+            </a>
+        </div>
+    </header>
+
+    <!-- Sección de Contenido Principal -->
+    <main class="container mx-auto px-4 py-16">
+
+        <!-- Sección de Características -->
+        <section id="features" class="mb-16">
+            <h2 class="text-4xl font-bold text-center mb-12 text-yellow-800">¿Por qué la Papa?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                
+                <!-- Tarjeta de Nutrición -->
+                <div class="bg-white p-8 rounded-xl shadow-lg transform transition-transform duration-300 hover:scale-105">
+                    <div class="text-6xl mb-4">🥔</div>
+                    <h3 class="text-2xl font-semibold mb-2 text-yellow-700">Nutrición</h3>
+                    <p class="text-gray-600">
+                        Una excelente fuente de potasio, vitamina C y energía.
+                    </p>
+                </div>
+
+                <!-- Tarjeta de Versatilidad -->
+                <div class="bg-white p-8 rounded-xl shadow-lg transform transition-transform duration-300 hover:scale-105">
+                    <div class="text-6xl mb-4">🍽️</div>
+                    <h3 class="text-2xl font-semibold mb-2 text-yellow-700">Versatilidad</h3>
+                    <p class="text-gray-600">
+                        Fritas, asadas, en puré, al vapor... ¡las posibilidades son infinitas!
+                    </p>
+                </div>
+
+                <!-- Tarjeta de Sostenibilidad -->
+                <div class="bg-white p-8 rounded-xl shadow-lg transform transition-transform duration-300 hover:scale-105">
+                    <div class="text-6xl mb-4">🌱</div>
+                    <h3 class="text-2xl font-semibold mb-2 text-yellow-700">Sostenibilidad</h3>
+                    <p class="text-gray-600">
+                        Un cultivo resiliente que prospera en diversos climas alrededor del mundo.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Datos Curiosos (Dinámica) -->
+        <section id="fun-facts" class="bg-yellow-700 text-white p-12 rounded-xl shadow-lg text-center mb-16">
+            <h2 class="text-3xl font-bold mb-4">Dato Curioso</h2>
+            <p id="fact-text" class="text-xl italic">
+                <!-- El texto se insertará aquí con JavaScript -->
+            </p>
+        </section>
+
+        <!-- Sección de Llamada a la Acción -->
+        <section id="cta" class="text-center bg-white p-12 rounded-xl shadow-lg">
+            <h2 class="text-4xl font-bold mb-4 text-yellow-800">¡Únete al Movimiento de la Papa!</h2>
+            <p class="text-xl mb-8 text-gray-600">
+                Descubre recetas increíbles y consejos de cocina que cambiarán tu forma de ver este tubérculo.
+            </p>
+            <a href="#" class="bg-yellow-700 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-yellow-800 btn-animate">
+                Ver Recetas
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="text-center py-8 text-gray-500 text-sm">
+        <p>&copy; 2024 La Papa Perfecta. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Script de JavaScript para la interactividad -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Arreglo de datos curiosos
+            const funFacts = [
+                "La papa es el cuarto cultivo alimenticio más grande del mundo.",
+                "En 1995, la papa se convirtió en el primer vegetal cultivado en el espacio.",
+                "Hay más de 4,000 variedades de papas conocidas, la mayoría originarias de los Andes.",
+                "La papa no engorda, es la forma en que se cocina lo que lo hace.",
+                "Una papa mediana contiene aproximadamente la mitad de la vitamina C diaria recomendada.",
+            ];
+
+            // Seleccionar un dato curioso al azar
+            const randomFact = funFacts[Math.floor(Math.random() * funFacts.length)];
+            
+            // Insertar el texto en el elemento HTML
+            document.getElementById('fact-text').textContent = randomFact;
+        });
+    </script>
+</body>
+</html>
